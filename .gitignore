@@ -18,14 +18,12 @@
 go.work
 
 # Environment variables
-.env
 
 # Build output
 bin/
 dist/
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -44,3 +42,5 @@ Thumbs.db
 
 # Air (hot reload) temporary files
 tmp/
+config.bat
+node_modules
